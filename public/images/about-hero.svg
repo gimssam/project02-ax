@@ -1,0 +1,112 @@
+<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="세이지그린과 블러시 톤으로 그린 꽃다발 일러스트">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4e6df"/>
+      <stop offset="55%" stop-color="#f0ebe0"/>
+      <stop offset="100%" stop-color="#c9d3bc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 배경 -->
+  <rect width="800" height="1000" fill="url(#bgGrad)"/>
+  <circle cx="400" cy="300" r="360" fill="url(#glow)"/>
+
+  <!-- 그림자 -->
+  <ellipse cx="400" cy="830" rx="230" ry="26" fill="#33402f" opacity="0.10"/>
+
+  <!-- 줄기 (부채꼴로 모여 리본에서 묶임) -->
+  <g fill="none" stroke="#7c8a6e" stroke-width="6" stroke-linecap="round">
+    <path d="M400 760 C 340 640, 300 520, 240 400"/>
+    <path d="M400 760 C 370 620, 350 480, 320 340"/>
+    <path d="M400 760 C 400 610, 400 460, 400 300"/>
+    <path d="M400 760 C 430 620, 450 480, 480 340"/>
+    <path d="M400 760 C 460 640, 500 520, 560 400"/>
+  </g>
+
+  <!-- 잎 -->
+  <g fill="#9db08c">
+    <ellipse cx="300" cy="560" rx="26" ry="12" transform="rotate(-35 300 560)"/>
+    <ellipse cx="470" cy="540" rx="26" ry="12" transform="rotate(35 470 540)"/>
+    <ellipse cx="400" cy="600" rx="24" ry="11" transform="rotate(90 400 600)"/>
+  </g>
+
+  <!-- 리본 -->
+  <g fill="#c98b6b">
+    <path d="M400 740 L360 780 L400 800 L440 780 Z"/>
+    <circle cx="400" cy="758" r="16"/>
+  </g>
+
+  <!-- 꽃 1: 블러시 라운드 블룸 -->
+  <g transform="translate(240 380)">
+    <circle r="14" fill="#e3b9ae"/>
+    <circle cx="-16" cy="-6" r="14" fill="#ecdcd4"/>
+    <circle cx="16" cy="-6" r="14" fill="#ecdcd4"/>
+    <circle cx="-10" cy="14" r="14" fill="#ecdcd4"/>
+    <circle cx="10" cy="14" r="14" fill="#ecdcd4"/>
+    <circle r="7" fill="#c98b6b"/>
+  </g>
+
+  <!-- 꽃 2: 크림 데이지형 -->
+  <g transform="translate(320 320)">
+    <g fill="#faf6ee">
+      <ellipse rx="7" ry="18" cy="-18"/>
+      <ellipse rx="7" ry="18" cy="18"/>
+      <ellipse rx="18" ry="7" cx="-18"/>
+      <ellipse rx="18" ry="7" cx="18"/>
+      <ellipse rx="7" ry="18" cy="-18" transform="rotate(45)"/>
+      <ellipse rx="7" ry="18" cy="18" transform="rotate(45)"/>
+      <ellipse rx="18" ry="7" cx="-18" transform="rotate(45)"/>
+      <ellipse rx="18" ry="7" cx="18" transform="rotate(45)"/>
+    </g>
+    <circle r="10" fill="#e8b94a"/>
+  </g>
+
+  <!-- 꽃 3: 세이지 라운드 블룸 (가운데, 가장 큼) -->
+  <g transform="translate(400 260)">
+    <circle r="18" fill="#aebd9d"/>
+    <circle cx="-20" cy="-8" r="18" fill="#c9d3bc"/>
+    <circle cx="20" cy="-8" r="18" fill="#c9d3bc"/>
+    <circle cx="-14" cy="18" r="18" fill="#c9d3bc"/>
+    <circle cx="14" cy="18" r="18" fill="#c9d3bc"/>
+    <circle r="9" fill="#f0ebe0"/>
+  </g>
+
+  <!-- 꽃 4: 크림 데이지형 -->
+  <g transform="translate(480 320)">
+    <g fill="#faf6ee">
+      <ellipse rx="7" ry="18" cy="-18"/>
+      <ellipse rx="7" ry="18" cy="18"/>
+      <ellipse rx="18" ry="7" cx="-18"/>
+      <ellipse rx="18" ry="7" cx="18"/>
+      <ellipse rx="7" ry="18" cy="-18" transform="rotate(45)"/>
+      <ellipse rx="7" ry="18" cy="18" transform="rotate(45)"/>
+      <ellipse rx="18" ry="7" cx="-18" transform="rotate(45)"/>
+      <ellipse rx="18" ry="7" cx="18" transform="rotate(45)"/>
+    </g>
+    <circle r="10" fill="#e8b94a"/>
+  </g>
+
+  <!-- 꽃 5: 블러시 라운드 블룸 -->
+  <g transform="translate(560 380)">
+    <circle r="14" fill="#e3b9ae"/>
+    <circle cx="-16" cy="-6" r="14" fill="#ecdcd4"/>
+    <circle cx="16" cy="-6" r="14" fill="#ecdcd4"/>
+    <circle cx="-10" cy="14" r="14" fill="#ecdcd4"/>
+    <circle cx="10" cy="14" r="14" fill="#ecdcd4"/>
+    <circle r="7" fill="#c98b6b"/>
+  </g>
+
+  <!-- 잔가지 포인트 -->
+  <g fill="none" stroke="#9db08c" stroke-width="3" stroke-linecap="round">
+    <path d="M360 420 q10 -20 4 -40"/>
+    <path d="M440 420 q-10 -20 -4 -40"/>
+  </g>
+  <g fill="#c9d3bc">
+    <circle cx="364" cy="378" r="4"/>
+    <circle cx="436" cy="378" r="4"/>
+  </g>
+</svg>
